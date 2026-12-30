@@ -1,4 +1,5 @@
 # Git_course
 for elzero web school Git course
 ## project notes
-second edit
+second edit   
+this is note
